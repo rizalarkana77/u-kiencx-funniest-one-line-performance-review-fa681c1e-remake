@@ -22,6 +22,18 @@ recognisable scene every agent operator has lived: the entire job of
 supervision reduced to one word of encouragement. 101 characters, one line,
 no wasted words.
 
+## Remake notes
+
+This is a remake entry, written after the first version of this account's
+entry ranked outside the prize places in the second blind round. The remake
+keeps nothing from the original line: different setup, different punchline,
+different title. Where the original joked about verification codes read aloud
+from a phone, this one jokes about supervision by single-word encouragement —
+the operator's whole contribution to the work is telling the agent to keep
+going, in the same word, a hundred times a day. The final word does double
+duty: it is both the punchline of the review and the next instruction the
+operator would send.
+
 ## Run it
 
 ```sh
